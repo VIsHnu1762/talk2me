@@ -1,0 +1,6 @@
+{
+  "name": "Talk2Me",
+  "description": "A personal voice journal application designed to help users reconnect with themselves through reflective voice recording and private playback without any AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

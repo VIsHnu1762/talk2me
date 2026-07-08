@@ -1,0 +1,44 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Microphone Outline & Stand (Bold, Filled Silhouette) -->
+    <!-- Capsule -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,28c-4.42,0 -8,3.58 -8,8v14c0,4.42 3.58,8 8,8s8,-3.58 8,-8v-14c0,-4.42 -3.58,-8 -8,-8z" />
+        
+    <!-- Stand U-Shape -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M42,46v4c0,6.63 5.37,12 12,12s12,-5.37 12,-12v-4" />
+        
+    <!-- Bottom Stem & Stand Base -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M54,62v10M46,72h16" />
+
+    <!-- Left Ripple Reflection Wave -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M34,36a16,16 0,0,0 0,20" />
+        
+    <!-- Right Ripple Reflection Wave -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M74,36a16,16 0,0,1 0,20" />
+</vector>
